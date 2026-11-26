@@ -1,0 +1,17 @@
+[project]
+name = "photography-crm-mobile"
+version = "1.0.0"
+description = "Мобильный клиент CRM фотостудии"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "kivy==2.3.1",
+    "kivymd==1.2.0",
+    "httpx==0.28.1",
+    "pillow==11.1.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+kivymd = { path = "wheels/kivymd-1.2.0-py3-none-any.whl" }
